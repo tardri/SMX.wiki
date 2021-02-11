@@ -1,2 +1,1 @@
-Welcome to the SMX wiki!
-hola 
+![]("C:\Users\kakau\Pictures\Imagen1.png")
