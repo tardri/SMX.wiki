@@ -1,1 +1,7 @@
-![]("C:\Users\kakau\Pictures\Imagen1.png")
+![vamos a ello](https://github.com/tardri/SMX/blob/main/Captura1.png)
+![selecionamos la base de datos de nuestro wordpress](https://github.com/tardri/SMX/blob/main/Captura2.png)
+![creamos un usuario para nuestro wordpress local](https://github.com/tardri/SMX/blob/main/Captura3.png)
+![aceder](https://github.com/tardri/SMX/blob/main/Captura4.png)
+![](https://github.com/tardri/SMX/blob/main/Captura5.png)
+![nos registramos con nuestro usuario](https://github.com/tardri/SMX/blob/main/Captura6.png)
+![este es nuestro escritorio de wordpress](https://github.com/tardri/SMX/blob/main/Captura7.png)
